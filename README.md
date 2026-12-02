@@ -20,9 +20,7 @@ To Implement Diffie Hellman Key Exchange Algorithm
 
 ## Program:
 ```
-
 #include <stdio.h>
-
 int power(int a, int b, int p)
 {
     int result = 1;
@@ -30,36 +28,26 @@ int power(int a, int b, int p)
         result = (result * a) % p;
     return result;
 }
-
 int main()
 {
     int p, g, a, b;
     int x, y, ka, kb;
-
     printf("Enter prime number: ");
     scanf("%d", &p);
-
     printf("Enter primitive root: ");
     scanf("%d", &g);
-
     printf("Enter private key of Alice: ");
     scanf("%d", &a);
-
     printf("Enter private key of Bob: ");
     scanf("%d", &b);
-
     x = power(g, a, p);
     y = power(g, b, p);
-
     printf("\nPublic key of Alice: %d", x);
     printf("\nPublic key of Bob: %d", y);
-
     ka = power(y, a, p);
     kb = power(x, b, p);
-
     printf("\nShared secret key of Alice: %d", ka);
     printf("\nShared secret key of Bob: %d", kb);
-
     if(ka == kb)
         printf("\nKey Exchange Successful");
     else
@@ -68,11 +56,8 @@ int main()
     return 0;
 }
 ```
-
 ## Output:
-
 <img width="765" height="602" alt="image" src="https://github.com/user-attachments/assets/330ecf72-a55c-4d74-8051-8d9dbe0ac50f" />
-
 
 ## Result:
   The program is executed successfully
